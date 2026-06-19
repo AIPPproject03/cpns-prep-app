@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#0F1B33" />
+  <meta name="description"
+    content="Aplikasi belajar dan simulasi SKD CPNS — TWK, TIU, TKP. 110 soal, 100 menit, sesuai format ujian resmi BKN." />
+  <title>CPNS SKD Prep</title>
+
+  <!-- Google Fonts: Fraunces · Plus Jakarta Sans · IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;1,700&family=IBM+Plex+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- SPA Root -->
+  <div id="app">
+    <div id="app-view">
+      <!-- Loading placeholder -->
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <span>Memuat aplikasi…</span>
+      </div>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="bottom-nav" id="bottom-nav" role="navigation" aria-label="Menu Utama">
+      <!-- Rendered by app.js -->
+    </nav>
+  </div>
+
+  <!-- ======= DATA FILES (load first, no dependencies) ======= -->
+  <script src="js/data-twk.js"></script>
+  <script src="js/data-tiu.js"></script>
+  <script src="js/data-tkp.js"></script>
+  <script src="js/data-materi.js"></script>
+  <script src="js/data-tips.js"></script>
+
+  <!-- ======= UTILITIES ======= -->
+  <script src="js/storage.js"></script>
+  <script src="js/quiz-engine.js"></script>
+  <script src="js/charts.js"></script>
+
+  <!-- ======= APPLICATION ======= -->
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
